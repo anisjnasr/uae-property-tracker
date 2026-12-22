@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>UAE Property Tracker</title>
+<meta name="description" content="Asking prices, rents, yields and price cuts for homes in Dubai and Abu Dhabi.">
+<meta name="theme-color" content="#141414">
+<link rel="preload" href="fonts/Inter-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=5">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231F1F1F'/%3E%3Cpath d='M7 25V15l5-3v13M14 25V8l5 3v14M21 25v-8l4 2v6' fill='none' stroke='%23F2A93B' stroke-width='2.2' stroke-linejoin='round'/%3E%3C/svg%3E">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#/pulse" aria-label="UAE Property Tracker, home">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" fill="var(--surface-2)"/><path d="M7 25V15l5-3v13M14 25V8l5 3v14M21 25v-8l4 2v6" fill="none" stroke="var(--brand)" stroke-width="2.2" stroke-linejoin="round"/></svg>
+    <span>UAE Property Tracker</span>
+  </a>
+  <nav id="nav" aria-label="Pages">
+    <a href="#/pulse" data-v="pulse"><span class="long">Market Pulse</span><span class="short">Pulse</span></a>
+    <a href="#/areas" data-v="areas">Areas</a>
+    <a href="#/deals" data-v="deals">Deals</a>
+    <a href="#/find" data-v="find"><span class="long">Find a Property</span><span class="short">Find</span></a>
+    <a href="#/watchlist" data-v="watchlist"><span class="long">Watchlist</span><span class="short">Saved</span></a>
+    <a href="#/settings" data-v="settings"><span class="long">Assumptions</span><span class="short">Costs</span></a>
+  </nav>
+</header>
+<div id="stamp" class="stamp"></div>
+<main id="main"><p class="empty">Loading…</p></main>
+<footer class="foot">Asking prices and rents from Property Finder listings. Actual sales from Dubai Land Department open data. Fees and yields are estimates, not financial advice.</footer>
+<script src="app.js?v=5"></script>
+</body>
+</html>
