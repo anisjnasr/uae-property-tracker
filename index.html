@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>UAE Property Tracker</title>
+<meta name="description" content="Asking prices, rents, yields and price cuts for homes in Dubai and Abu Dhabi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=3">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230E6B70'/%3E%3Cpath d='M7 25V15l5-3v13M14 25V8l5 3v14M21 25v-8l4 2v6' fill='none' stroke='%23E2B65C' stroke-width='2.2' stroke-linejoin='round'/%3E%3C/svg%3E">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#/pulse" aria-label="UAE Property Tracker, home">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="var(--brand)"/><path d="M7 25V15l5-3v13M14 25V8l5 3v14M21 25v-8l4 2v6" fill="none" stroke="var(--gold)" stroke-width="2.2" stroke-linejoin="round"/></svg>
+    <span>UAE Property Tracker</span>
+  </a>
+  <nav id="nav" aria-label="Pages">
+    <a href="#/pulse" data-v="pulse"><span class="long">Market Pulse</span><span class="short">Pulse</span></a>
+    <a href="#/areas" data-v="areas">Areas</a>
+    <a href="#/deals" data-v="deals">Deals</a>
+    <a href="#/find" data-v="find"><span class="long">Find a Property</span><span class="short">Find</span></a>
+    <a href="#/watchlist" data-v="watchlist"><span class="long">Watchlist</span><span class="short">Saved</span></a>
+    <a href="#/settings" data-v="settings"><span class="long">Assumptions</span><span class="short">Costs</span></a>
+  </nav>
+  <button id="theme" type="button" aria-label="Switch light or dark">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z" fill="currentColor"/></svg>
+  </button>
+</header>
+<div id="stamp" class="stamp"></div>
+<main id="main"><p class="empty">Loading…</p></main>
+<footer class="foot">Asking prices and rents from Property Finder listings. Actual sales from Dubai Land Department open data. Fees and yields are estimates, not financial advice.</footer>
+<script src="app.js?v=3"></script>
+</body>
+</html>
